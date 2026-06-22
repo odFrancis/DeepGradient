@@ -1,4 +1,4 @@
-# xRM Portals Community Edition
+# Homelab
 
 xRM Portals Community Edition is a fork of the open source release of [Portal Capabilities for Microsoft Dynamics 365](https://docs.microsoft.com/en-us/dynamics365/customer-engagement/portals/administer-manage-portal-dynamics-365) version 8.3. It continues from the [announced one-time release of Portals source code](https://roadmap.dynamics.com/?i=e2f80f10-118c-e711-8118-3863bb36dd08#) made available on the [Microsoft Download Center](https://www.microsoft.com/en-us/download/details.aspx?id=55789) under the MIT license.
 
@@ -30,7 +30,7 @@ To build the project, ensure that you have [Git](https://git-scm.com/downloads) 
 
 - Clone the repository using Git:
   ```sh
-  git clone https://github.com/Adoxio/xRM-Portals-Community-Edition.git
+  git clone https://github.com/Adoxio/Homelab.git
   ```
 - Open the `Solutions\Portals\Portals.sln` solution file in Visual Studio
 - Build the `Portals` solution or the `MasterPortal` project in Visual Studio
@@ -61,9 +61,9 @@ The following system requirements are additional to those listed in `Self-hosted
 
 - IIS 7.5 (Windows 7 or Windows Server 2008 R2) requires the installation of the [IIS Application Initialization module](https://www.iis.net/downloads/microsoft/application-initialization). Use the `x64` download link at the [bottom of the page](https://www.iis.net/downloads/microsoft/application-initialization#additionalDownloads).
 
-- TLS 1.2 needs to be enabled on older operating systems when connecting to Dynamics 365 CE Online 9.0. Refer to the [Enable TLS 1.2 and 1.1 support on older operating systems](https://github.com/Adoxio/xRM-Portals-Community-Edition/wiki/Enable-TLS-1.2-and-1.1-support-on-older-operating-systems) wiki page for full instructions.
+- TLS 1.2 needs to be enabled on older operating systems when connecting to Dynamics 365 CE Online 9.0. Refer to the [Enable TLS 1.2 and 1.1 support on older operating systems](https://github.com/Adoxio/Homelab/wiki/Enable-TLS-1.2-and-1.1-support-on-older-operating-systems) wiki page for full instructions.
 
-- File system permissions need to be set for general functionality and search indexing to work. Refer to the [File System Permissions](https://github.com/Adoxio/xRM-Portals-Community-Edition/wiki/File-System-Permissions) wiki page for full instructions.
+- File system permissions need to be set for general functionality and search indexing to work. Refer to the [File System Permissions](https://github.com/Adoxio/Homelab/wiki/File-System-Permissions) wiki page for full instructions.
 
 - A machine key should be added to the web.config file to ensure cryptographic operations always use the same settings rather than using auto-generated encryption keys (e.g. when hosted a web farm or after application restarts). This can be accomplished using IIS Manager as described in the MSDN blog post [Easiest way to generate MachineKey](https://blogs.msdn.microsoft.com/amb/2012/07/31/easiest-way-to-generate-machinekey/). Adxstudio Portals 7.x used the validation method `SHA1` and the encryption method `AES`.
 
@@ -71,8 +71,8 @@ The following system requirements are additional to those listed in `Self-hosted
 
 There are two primary methods of obtaining support for this project:
 
-1. Community-driven support is available by [submitting issues](https://github.com/Adoxio/xRM-Portals-Community-Edition/issues) to this GitHub project
-2. Commercial support options are available from [Adoxio](https://www.adoxio.com/xRM-Portals-Community-Edition/)
+1. Community-driven support is available by [submitting issues](https://github.com/Adoxio/Homelab/issues) to this GitHub project
+2. Commercial support options are available from [Adoxio](https://www.adoxio.com/Homelab/)
 
 ## License
 
